@@ -1,0 +1,13 @@
+# runtime data: chats, accounts, generated images
+data/
+# local settings (may hold an API key); see config.example.json
+config.json
+.env
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.bak_*
+review_gpt/
+.claude/

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Nocturne</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/">Nocturne<span>β</span></a>
+  <nav class="nav">
+    <a href="#/" data-nav="home">ホーム</a>
+    <a href="#/search" data-nav="search">さがす</a>
+    <a href="#/rankings" data-nav="rankings">ランキング</a>
+    <a href="#/novels" data-nav="novels">ノベル</a>
+    <a href="#/chats" data-nav="chats">トーク</a>
+    <a href="#/create" data-nav="create">つくる</a>
+  </nav>
+  <div class="me" id="me"></div>
+</header>
+<main id="view"></main>
+<div class="dock" id="dock">
+<div id="dockslot"></div>
+<nav class="tabbar">
+  <a href="#/" data-nav="home"><i>⌂</i>ホーム</a>
+  <a href="#/search" data-nav="search"><i>⌕</i>さがす</a>
+  <a href="#/novels" data-nav="novels"><i>📖</i>ノベル</a>
+  <a href="#/create" data-nav="create"><i>＋</i>つくる</a>
+  <a href="#/chats" data-nav="chats"><i>✉</i>トーク</a>
+  <a href="#/me" data-nav="me"><i>☺</i>マイページ</a>
+</nav>
+</div>
+<div id="toast"></div>
+<div id="modal" class="modal hidden"><div class="modal-box" id="modal-box"></div></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

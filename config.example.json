@@ -1,0 +1,21 @@
+{
+  "llm_base": "http://127.0.0.1:8238/v1",
+  "llm_model": "",
+  "llm_api_key": "",
+  "llm_max_tokens": 800,
+  "llm_temperature": 0.9,
+  "history_messages": 30,
+  "comfy_url": "http://127.0.0.1:8188",
+  "checkpoint": "unholyDesireMixSinister_v90.safetensors",
+  "image_steps": 16,
+  "image_cfg": 2.5,
+  "start_points": 300,
+  "daily_bonus": 50,
+  "cost_chat": 0,
+  "cost_image": 0,
+  "admins": [],
+  "single_user": true,
+  "owner_name": "owner",
+  "llm_thinking": false,
+  "owner_id": null
+}
